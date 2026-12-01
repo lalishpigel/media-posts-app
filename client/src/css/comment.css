@@ -1,0 +1,82 @@
+/* comment.css */
+
+/* קונטיינר תגובה */
+.comment-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee; /* קו עדין מתחת לכל תגובה */
+  position: relative;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* שם ומייל מעל התגובה, מאוד קטנים */
+.comment-header {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 3px;
+}
+
+.comment-author {
+  font-size: 0.65rem;  /* קטן מאוד */
+  font-weight: 500;
+  color: #555;
+}
+
+.comment-email {
+  font-size: 0.6rem;   /* עוד יותר קטן */
+  color: #888;
+  margin-top: 1px;
+}
+
+/* תוכן התגובה */
+.comment-body {
+  font-size: 0.8rem;  /* קצת גדול מהשם והמייל, קריא אך מינימלי */
+  color: #222;
+  margin: 3px 0;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+/* כפתורים בצד */
+.comment-actions {
+  position: absolute;
+  top: 8px;
+  right: 0;
+  display: flex;
+  gap: 6px;
+}
+
+/* כפתורים נקיים ונעימים */
+.btn-comment {
+  background-color: transparent;
+  border: 1px solid #aaa;
+  color: #555;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-comment:hover {
+  background-color: #555;
+  color: #fff;
+  border-color: #555;
+}
+
+/* textarea לעריכה */
+.add-item-textarea {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 0.8rem;
+  resize: none;
+  background-color: #fff;
+}
+
+/* שגיאות */
+.comment-error {
+  color: red;
+  font-size: 0.65rem;
+  margin-top: 2px;
+}

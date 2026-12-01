@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap');
+
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* גובה מסך מלא */
+  background-color: #f1f3f5;
+  direction: rtl;
+  font-family: 'Heebo', sans-serif;
+  overflow: hidden; /* מונע גלילה של הדף כולו */
+}
+
+.profile-card {
+  background: #ffffff;
+  padding: 25px 40px; /* צמצום פדינג כדי לחסוך מקום */
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 800px;
+  max-height: 95vh; /* מבטיח שהכרטיס לא יצא מהמסך */
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-title {
+  color: #212529;
+  font-size: 24px; /* הקטנה קלה */
+  margin: 0 0 5px 0;
+  font-weight: 700;
+  text-align: center;
+}
+
+.profile-subtitle {
+  color: #6c757d;
+  font-size: 14px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.section-title {
+  color: #495057;
+  font-size: 13px;
+  margin: 15px 0 10px 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #dee2e6;
+}
+
+/* גריד של 3 עמודות כדי לנצל את רוחב המסך ולחסוך גובה */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 12px;
+}
+
+.input-field {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+  font-size: 14px;
+  background-color: #f8f9fa;
+  transition: all 0.2s;
+  font-family: 'Heebo', sans-serif;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #212529;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(33, 37, 41, 0.05);
+}
+
+.submit-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #212529;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: all 0.2s;
+}
+
+.submit-button:hover {
+  background-color: #000;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* התאמה למסכים קטנים - מעבר ל-2 עמודות */
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

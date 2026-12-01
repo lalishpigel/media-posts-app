@@ -1,0 +1,189 @@
+/* src/css/posts.css */
+
+/* ====== Post Card ====== */
+.post-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+  cursor: default;
+}
+
+.post-card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* ====== Post Header ====== */
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.post-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #222;
+  cursor: pointer;
+  margin: 0;
+  transition: color 0.2s ease;
+}
+
+.post-title:hover {
+  color: #750101;
+}
+
+.post-id-badge {
+  font-size: 0.75rem;
+  color: #888;
+  margin-left: 8px;
+}
+
+/* ====== Post Body ====== */
+.post-body {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  white-space: pre-wrap; /* שומר על שורות בפוסטים עם רווחים */
+}
+
+/* ====== Post Footer / Buttons ====== */
+.post-footer {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* בסיס לכל הכפתורים */
+.post-footer button {
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+/* כפתורי עריכה / שמירה */
+.btn-edit {
+  background-color: #f0f0f0;
+  color: #222;
+}
+
+.btn-edit:hover {
+  background-color: #e2e2e2;
+}
+
+.btn-delete {
+  background-color: #ffd6d6;
+  color: #d9534f;
+}
+
+.btn-delete:hover {
+  background-color: #ffb3b3;
+}
+
+.btn-save {
+  background-color: #d4f0d4;
+  color: #28a745;
+}
+
+.btn-save:hover {
+  background-color: #b2e6b2;
+}
+
+.btn-text {
+  background: none;
+  color: #555;
+}
+
+.btn-text:hover {
+  color: #222;
+}
+
+.btn-comments-toggle {
+  background-color: #f0f0f0;
+  color: #222;
+}
+
+.btn-comments-toggle:hover {
+  background-color: #e2e2e2;
+}
+
+/* ====== Input / Textarea Editing ====== */
+.add-item-input,
+.add-item-textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.add-item-input:focus,
+.add-item-textarea:focus {
+  border-color: #750101;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 500px) {
+  .post-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .post-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+/* ====== Input / Textarea Editing ====== */
+.add-item-input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+/* textarea לעריכת גוף הפוסט */
+.add-item-textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+  min-height: 120px;  /* כאן הגדלתי את הגובה */
+  resize: vertical;   /* מאפשר למשתמש לשנות את הגובה אם רוצה */
+}
+
+.add-item-input:focus,
+.add-item-textarea:focus {
+  border-color: #750101;
+}
+
+/* ====== Highlight Selected Post ====== */
+.post-card.selected {
+  border: 2px solid #750101; /* צבע מודגש */
+  box-shadow: 0 6px 20px rgba(117, 1, 1, 0.2); /* צל חזק יותר */
+  transform: translateY(-2px); /* הרמה קלה */
+  transition: all 0.2s ease-in-out;
+}
+

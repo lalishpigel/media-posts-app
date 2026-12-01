@@ -1,0 +1,79 @@
+/* src/css/photos.css */
+
+/* קונטיינר הדף */
+.posts-page-container {
+  padding: 20px 24px;
+  background-color: #fff;
+  border-radius: 16px;
+  min-height: 80vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* כותרת וניווט */
+.posts-page-container h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #4b2e1f;
+  margin: 0;
+}
+
+.nav-button.home-link-btn {
+  background: #f7e2d1;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.nav-button.home-link-btn:hover {
+  background: #e9d1b8;
+}
+
+/* גריד התמונות */
+.photos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* כפתור טען עוד */
+.btn-load-more {
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #f7e2d1;
+  color: #4b2e1f;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  align-self: center;
+  transition: background 0.2s;
+}
+
+.btn-load-more:hover {
+  background: #e9d1b8;
+}
+
+/* הודעת טעינה */
+.posts-page-container p {
+  text-align: center;
+  font-size: 1rem;
+  color: #4b2e1f;
+}
+
+/* התאמה למובייל */
+@media (max-width: 768px) {
+  .photos-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 14px;
+  }
+
+  .nav-button.home-link-btn {
+    font-size: 0.85rem;
+    padding: 5px 10px;
+  }
+}

@@ -1,0 +1,98 @@
+.photo-item {
+  position: relative;
+  width: 300px;           /* הגדלנו את הרוחב */
+  aspect-ratio: 4 / 3;    /* יחס נוף נשאר */
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.photo-item:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+
+.photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* overlay עם כפתורים */
+.photo-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.18);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 8px;
+  border-radius: 12px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+
+.photo-item:hover .photo-overlay,
+.photo-overlay.editing {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* כותרת על התמונה */
+.photo-title-container {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  right: 8px;
+  background: rgba(255,255,255,0.85);
+  padding: 4px 8px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.photo-title {
+  font-size: 0.85rem;
+  color: #333;
+  margin: 0;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+.photo-title-input {
+  width: 100%;
+  padding: 4px 6px;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  box-sizing: border-box;
+  background: rgba(255,255,255,0.95);
+  color: #000;
+}
+
+/* כפתורים קטנים בחלק התחתון */
+.photo-overlay .btn-post {
+  align-self: center;
+  padding: 4px 8px;
+  font-size: 0.7rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-edit { background: #fff1e5; color: #4b2e1f; }
+.btn-edit:hover { background: #f5e0ce; }
+
+.btn-save { background: #dff4e5; color: #2e4b3f; }
+.btn-save:hover { background: #c2e9cc; }
+
+.btn-delete { background: #fcdada; color: #7a2e2e; }
+.btn-delete:hover { background: #f4baba; }

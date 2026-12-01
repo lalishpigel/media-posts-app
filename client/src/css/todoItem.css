@@ -1,0 +1,98 @@
+/* checkbox – קו עדין */
+.custom-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 22px;
+  height: 16px;
+  cursor: pointer;
+  position: relative;
+  margin-top: 4px;
+}
+
+/* הקו הדק והבהיר */
+.custom-checkbox::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background: #d6d6d6; /* בהיר */
+  border-radius: 2px;
+}
+
+/* וי שחור, קטן ונקי */
+.custom-checkbox:checked::after {
+  content: "✓";
+  position: absolute;
+  bottom: 3px;
+  left: 2px;
+  font-size: 14px;
+  color: #000;
+  font-weight: 600;
+}
+/* כותרת משימה – קצת יותר גדולה וקצת יותר עבה */
+.todo-text {
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  color: #2b2b2b;
+}
+
+/* אינפוט עריכה – עדין ונעים */
+.clean-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid #d8cf9a;
+  padding: 4px 2px;
+  outline: none;
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #2b2b2b;
+  transition: border-color 0.25s ease;
+}
+
+/* פוקוס עדין */
+.clean-input:focus {
+  border-bottom-color: #b8ab5a;
+}
+
+/* טקסט placeholder (אם יש) */
+.clean-input::placeholder {
+  color: #a5a5a5;
+  font-weight: 400;
+}
+
+
+/* אזור פעולות – כפתורים אחד ליד השני */
+.actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+/* כפתורי עריכה / מחיקה – עדינים */
+.btn-text {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.05rem;
+  padding: 6px;
+  border-radius: 8px;
+  opacity: 0.6;
+  transition: opacity 0.2s ease, background 0.2s ease, transform 0.15s ease;
+}
+
+.list-item:hover .btn-text {
+  opacity: 1;
+}
+
+.btn-text:hover {
+  background: rgba(0, 0, 0, 0.08);
+  transform: scale(1.08);
+}
+
+.btn-text:active {
+  transform: scale(0.95);
+}

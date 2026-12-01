@@ -1,0 +1,93 @@
+/* בסיס לעמוד */
+html, body {
+  height: 90%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* albums-page – תופס את כל החלל מתחת ל-Header */
+.albums-page {
+  display: flex;
+  direction: rtl;
+  gap: 28px;
+
+  height: calc(100vh - 80px); /* כל החלל מתחת ל-Header */
+  padding: 24px;
+  box-sizing: border-box;
+
+  background: #ffffff; /* רקע לבן */
+  border-radius: 20px;
+  overflow: hidden; /* מונע גלילה חיצונית */
+}
+
+/* סיידבר */
+.albums-sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  border-radius: 24px;
+  padding: 28px 24px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  height: 100%; /* ממלא את הגובה של albums-page */
+  overflow: hidden;
+
+  background: #fdfdfd; /* רקע לבן מאוד עדין */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05); /* צל קל להפרדה מהתוכן */
+}
+
+/* כותרת סיידבר */
+.albums-sidebar h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #4b2e1f;
+  text-align: center;
+}
+
+/* קונטיינר האלבומים */
+.albums-grid-container {
+  flex: 1;
+  background: #ffffff; /* רקע לבן */
+  border-radius: 28px;
+  padding: 24px;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 0;          /* חשוב ב-flex */
+  overflow-y: auto;       /* גלילה פנימית */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05); /* צל עדין */
+}
+
+/* גריד האלבומים */
+.albums-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 28px;
+}
+
+/* scrollbar אלגנטי */
+.albums-grid-container::-webkit-scrollbar {
+  width: 10px;
+}
+
+.albums-grid-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.albums-grid-container::-webkit-scrollbar-thumb {
+  background: #d1b8a3;
+  border-radius: 10px;
+}
+
+/* הודעה כשאין אלבומים */
+.albums-grid-container p {
+  font-size: 16px;
+  color: #7a4a32;
+  text-align: center;
+  margin-top: 40px;
+}
+

@@ -1,0 +1,73 @@
+.album-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  min-height: 250px;
+  width: 100%;
+  border-radius: 34px;
+  text-decoration: none;
+
+  background: #f1e5bd;            /* קרם עמוק */
+  border: 1px solid #f0cf8b;
+
+  box-shadow:
+    0 30px 80px rgba(120, 85, 60, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+
+  transition: transform 0.45s ease, box-shadow 0.45s ease;
+}
+
+.album-card:hover {
+  transform: translateY(-14px);
+  box-shadow:
+    0 50px 120px rgba(120, 85, 60, 0.38);
+}
+
+/* Header */
+.album-header {
+  padding: 28px 36px;
+}
+
+/* ID */
+.album-id {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #7a4a2d;
+
+  padding: 10px 20px;
+  border-radius: 999px;
+}
+
+/* Body */
+.album-body {
+  padding: 38px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Title */
+.album-title {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 600;
+  color: #890e33;
+  line-height: 1.6;
+}
+
+/* Hint */
+.album-hint {
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: #9a6b52;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: all 0.3s ease;
+}
+
+.album-card:hover .album-hint {
+  opacity: 1;
+  transform: translateY(0);
+}
